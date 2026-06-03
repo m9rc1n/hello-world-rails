@@ -1,6 +1,5 @@
 class HelloController < ApplicationController
   def index
-    render plain: "Hello World from Rails"
+    render plain: HelloWorldPrinter.call
   end
 end
-
