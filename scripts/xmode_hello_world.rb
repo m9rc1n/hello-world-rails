@@ -62,6 +62,5 @@ RUBY
 puts "Objective: #{OBJECTIVE_TEXT}"
 puts "Plan: README documentation -> Rails service -> Rails test"
 puts "Information flow: objective captured, implementation generated, evidence written"
-puts "Hello World from Rails sandbox"
 puts "Evidence: README.md, app/services/hello_world_printer.rb, test/services/hello_world_printer_test.rb"
-
+puts "Hello World from Rails sandbox"
